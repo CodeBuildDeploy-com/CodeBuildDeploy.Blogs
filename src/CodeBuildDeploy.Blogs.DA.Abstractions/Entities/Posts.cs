@@ -164,6 +164,20 @@
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.HomeLabSetupId,
                     UrlSlug = "homelab-azure-infrastructure"
+                },
+
+                new()
+                {
+                    Id = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
+                    Title = "Mac theme on Ubuntu",
+                    ShortDescription = "Switching WhiteSur between light and dark",
+                    Description = "How I set up WhiteSur on Ubuntu 26.04 and wrote a Bash command to switch GNOME Shell, GTK apps and icons together.",
+                    Content = "MacThemeOnUbuntu",
+                    Published = true,
+                    PostedOn = new DateTime(2026, 12, 16),
+                    AuthorId = Authors.MarkPollardId,
+                    CategoryId = Categories.WorkstationSetupId,
+                    UrlSlug = "mac-theme-on-ubuntu"
                 }
             ];
         }

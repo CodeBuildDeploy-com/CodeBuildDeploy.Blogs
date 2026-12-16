@@ -339,6 +339,19 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             ShortDescription = "Terraform, Azure DevOps and AKS",
                             Title = "Azure Infrastructure",
                             UrlSlug = "homelab-azure-infrastructure"
+                        },
+                        new
+                        {
+                            Id = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
+                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
+                            CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
+                            Content = "MacThemeOnUbuntu",
+                            Description = "How I set up WhiteSur on Ubuntu 26.04 and wrote a Bash command to switch GNOME Shell, GTK apps and icons together.",
+                            PostedOn = new DateTime(2026, 12, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Published = true,
+                            ShortDescription = "Switching WhiteSur between light and dark",
+                            Title = "Mac theme on Ubuntu",
+                            UrlSlug = "mac-theme-on-ubuntu"
                         });
                 });
 
@@ -548,6 +561,11 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         {
                             PostId = new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"),
                             TagId = new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7")
+                        },
+                        new
+                        {
+                            PostId = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
+                            TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa")
                         });
                 });
 

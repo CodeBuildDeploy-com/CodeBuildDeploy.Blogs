@@ -350,7 +350,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
                             Content = "MacThemeOnUbuntu",
                             Description = "How I set up WhiteSur on Ubuntu 26.04 and wrote a Bash command to switch GNOME Shell, GTK apps and icons together.",
-                            PostedOn = new DateTime(2026, 12, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2026, 12, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
                             ShortDescription = "Switching WhiteSur between light and dark",
                             Title = "Mac theme on Ubuntu",

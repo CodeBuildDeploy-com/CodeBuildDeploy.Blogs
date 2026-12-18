@@ -14,6 +14,8 @@
 
         public bool Published { get; set; }
 
+        public int? Rank { get; set; }
+
         public DateTime PostedOn { get; set; }
 
         public DateTime? Modified { get; set; }

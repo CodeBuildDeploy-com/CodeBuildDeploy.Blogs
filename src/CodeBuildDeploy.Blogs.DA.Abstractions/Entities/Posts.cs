@@ -17,6 +17,7 @@
                     Modified = DateTime.Parse("2015-03-31 00:00:00"),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.WorkstationSetupId,
+                    Rank = 70,
                     UrlSlug = "Libraries" },
                 
                 new() {
@@ -30,6 +31,7 @@
                     Modified = DateTime.Parse("2024-06-17 00:00:00"),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.WorkstationSetupId,
+                    Rank = 60,
                     UrlSlug = "Tools" },
                 
                 new() {
@@ -43,6 +45,7 @@
                     Modified = DateTime.Parse("2015-05-31 00:00:00"),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.WorkstationSetupId,
+                    Rank = 50,
                     UrlSlug = "PowerShellRemoting" },
 
                 new() {
@@ -56,6 +59,7 @@
                     Modified = DateTime.Parse("2024-06-07 00:00:00"),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.WorkstationSetupId,
+                    Rank = 40,
                     UrlSlug = "WSLInterop" },
 
                 new() {
@@ -69,6 +73,7 @@
                     Modified = DateTime.Parse("2024-06-07 00:00:00"),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.WorkstationSetupId,
+                    Rank = 30,
                     UrlSlug = "WslAnsible" },
                 
                 new() {
@@ -82,6 +87,7 @@
                     Modified = DateTime.Parse("2021-10-11 00:00:00"),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.SoftwareDeliveryId,
+                    Rank = 30,
                     UrlSlug = "TrunkBasedDev" },
 
                 new() {
@@ -95,6 +101,7 @@
                     Modified = DateTime.Parse("2024-06-10 00:00:00"),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.WorkstationSetupId,
+                    Rank = 20,
                     UrlSlug = "MyShell" },
 
                 new() {
@@ -108,6 +115,7 @@
                     Modified = DateTime.Parse("2024-06-18 00:00:00"),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.SoftwareDeliveryId,
+                    Rank = 10,
                     UrlSlug = "devops-cli-azenvs" },
 
 
@@ -122,6 +130,7 @@
                     Modified = DateTime.Parse("2024-06-18 00:00:00"),
                     AuthorId = Authors.AndyWhiteId,
                     CategoryId = Categories.SoftwareDeliveryId,
+                    Rank = 20,
                     UrlSlug = "ZeroBugs" },
 
                 new()
@@ -135,6 +144,7 @@
                     PostedOn = new DateTime(2026, 11, 25),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.HomeLabSetupId,
+                    Rank = 10,
                     UrlSlug = "homelab-network-and-edge"
                 },
 
@@ -149,6 +159,7 @@
                     PostedOn = new DateTime(2026, 11, 25),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.HomeLabSetupId,
+                    Rank = 20,
                     UrlSlug = "homelab-proxmox-cluster"
                 },
 
@@ -163,6 +174,7 @@
                     PostedOn = new DateTime(2026, 11, 25),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.HomeLabSetupId,
+                    Rank = 30,
                     UrlSlug = "homelab-azure-infrastructure"
                 },
 
@@ -174,9 +186,10 @@
                     Description = "How I set up WhiteSur on Ubuntu 26.04 and wrote a Bash command to switch GNOME Shell, GTK apps and icons together.",
                     Content = "MacThemeOnUbuntu",
                     Published = true,
-                    PostedOn = new DateTime(2026, 12, 16),
+                    PostedOn = new DateTime(2026, 12, 13),
                     AuthorId = Authors.MarkPollardId,
                     CategoryId = Categories.WorkstationSetupId,
+                    Rank = 10,
                     UrlSlug = "mac-theme-on-ubuntu"
                 }
             ];

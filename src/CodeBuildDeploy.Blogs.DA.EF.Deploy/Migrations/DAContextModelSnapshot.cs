@@ -94,6 +94,9 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         .HasMaxLength(50)
                         .HasColumnType("nvarchar(50)");
 
+                    b.Property<int?>("Rank")
+                        .HasColumnType("int");
+
                     b.HasKey("Id");
 
                     b.ToTable("Category", "blg");
@@ -102,20 +105,23 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         new
                         {
                             Id = new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"),
-                            Description = "Articles talking about how we like to deliver software here at CodeBuildDeploy, using the CodeBuildDeploy software as an example / POC delivery project. Includes key areas and concepts such as Continuous Delivery, DevOps Cultures, Automation, Continuous Improvement, Software Engineering Practices and all things Software Delivery.",
-                            Name = "Software Delivery"
+                            Description = "Articles talking about how we like to deliver software here at CodeBuildDeploy, using the CodeBuildDeploy software as an example / POC delivery project.\n\nIncludes key areas and concepts such as Continuous Delivery, DevOps Cultures, Automation, Continuous Improvement, Software Engineering Practices and all things Software Delivery.",
+                            Name = "Software Delivery",
+                            Rank = 10
                         },
                         new
                         {
                             Id = new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"),
-                            Description = "How I run the network, Proxmox cluster, and Azure infrastructure behind the HomeLab and CodeBuildDeploy.",
-                            Name = "HomeLab Setup"
+                            Description = "Working from home is a big part of software delivery today. A HomeLab gives me a place to try out the tools and practices I use to build, deploy and run software.\n\nHere’s how I set up my network, run development environments on Proxmox and connect the lab to Azure for CodeBuildDeploy.",
+                            Name = "HomeLab Setup",
+                            Rank = 20
                         },
                         new
                         {
                             Id = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
-                            Description = "An engineers workstation setup is an imperative part of their capability to deliver software effectively, comfortably and productively. This section details the setups of the CodeBuildDeploy family. It includes articles on how to setup tools that we find useful.",
-                            Name = "Workstation Setup"
+                            Description = "An engineers workstation setup is an imperative part of their capability to deliver software effectively, comfortably and productively.\n\nThis section details the setups of the CodeBuildDeploy family. It includes articles on how to setup tools that we find useful.",
+                            Name = "Workstation Setup",
+                            Rank = 30
                         });
                 });
 
@@ -151,6 +157,9 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                     b.Property<bool>("Published")
                         .HasColumnType("bit");
 
+                    b.Property<int?>("Rank")
+                        .HasColumnType("int");
+
                     b.Property<string>("ShortDescription")
                         .IsRequired()
                         .HasMaxLength(50)
@@ -185,6 +194,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 70,
                             ShortDescription = "Libraries you may like",
                             Title = "Libraries",
                             UrlSlug = "Libraries"
@@ -199,6 +209,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2024, 6, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 60,
                             ShortDescription = "My favourite software tools",
                             Title = "Tools",
                             UrlSlug = "Tools"
@@ -213,6 +224,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2015, 5, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2015, 5, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 50,
                             ShortDescription = "Enable and work with powershell remoting",
                             Title = "PowerShell Remoting",
                             UrlSlug = "PowerShellRemoting"
@@ -227,6 +239,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2024, 6, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2019, 10, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 40,
                             ShortDescription = "Linux commands on Windows",
                             Title = "WSL Interop",
                             UrlSlug = "WSLInterop"
@@ -241,6 +254,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2024, 6, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2019, 10, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 30,
                             ShortDescription = "Setting up Ansible on WSL",
                             Title = "Ansible on WSL",
                             UrlSlug = "WslAnsible"
@@ -255,6 +269,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2021, 10, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2021, 10, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 30,
                             ShortDescription = "Trunk Based Development",
                             Title = "Trunk Based Development",
                             UrlSlug = "TrunkBasedDev"
@@ -269,6 +284,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2024, 6, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2024, 6, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 20,
                             ShortDescription = "Having fun customizing my PowerShell terminal",
                             Title = "Oh MY Shell",
                             UrlSlug = "MyShell"
@@ -283,6 +299,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 10,
                             ShortDescription = "Azure Envs CLI container for DevOps teams",
                             Title = "Azure Envs CLI container",
                             UrlSlug = "devops-cli-azenvs"
@@ -297,6 +314,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 20,
                             ShortDescription = "Delete all the bugs from your backlog, now!",
                             Title = "Zero Bugs",
                             UrlSlug = "ZeroBugs"
@@ -310,6 +328,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Description = "How I run the HomeLab network and publish the CodeBuildDeploy dev sites through a private connection to Azure.",
                             PostedOn = new DateTime(2026, 11, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 10,
                             ShortDescription = "Routing, DNS and private ingress",
                             Title = "Network and edge",
                             UrlSlug = "homelab-network-and-edge"
@@ -323,6 +342,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Description = "How I use a three-node Proxmox cluster to run home automation, media services, cameras and development workstations.",
                             PostedOn = new DateTime(2026, 11, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 20,
                             ShortDescription = "Virtualization, storage and backups",
                             Title = "Proxmox cluster",
                             UrlSlug = "homelab-proxmox-cluster"
@@ -336,6 +356,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Description = "How I provision CodeBuildDeploy on Azure with Terraform and deploy the application to Kubernetes with Helm.",
                             PostedOn = new DateTime(2026, 11, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 30,
                             ShortDescription = "Terraform, Azure DevOps and AKS",
                             Title = "Azure Infrastructure",
                             UrlSlug = "homelab-azure-infrastructure"
@@ -347,8 +368,9 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
                             Content = "MacThemeOnUbuntu",
                             Description = "How I set up WhiteSur on Ubuntu 26.04 and wrote a Bash command to switch GNOME Shell, GTK apps and icons together.",
-                            PostedOn = new DateTime(2026, 12, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2026, 12, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
+                            Rank = 10,
                             ShortDescription = "Switching WhiteSur between light and dark",
                             Title = "Mac theme on Ubuntu",
                             UrlSlug = "mac-theme-on-ubuntu"

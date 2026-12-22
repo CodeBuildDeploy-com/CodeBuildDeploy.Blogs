@@ -186,21 +186,6 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                     b.HasData(
                         new
                         {
-                            Id = new Guid("30c34d37-a663-4879-a294-e1b78431d611"),
-                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
-                            CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
-                            Content = "Libraries",
-                            Description = "This section lists libraries I often use. These range from logging frameworks to testing tools used for testing / mocking etc.",
-                            Modified = new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            PostedOn = new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Published = true,
-                            Rank = 70,
-                            ShortDescription = "Libraries you may like",
-                            Title = "Libraries",
-                            UrlSlug = "Libraries"
-                        },
-                        new
-                        {
                             Id = new Guid("26d005b9-5505-4646-9194-cd8358817ac8"),
                             AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
                             CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),

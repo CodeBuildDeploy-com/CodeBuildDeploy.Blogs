@@ -5,7 +5,7 @@ using CodeBuildDeploy.Blogs.DA.Queries;
 
 namespace CodeBuildDeploy.Blogs.DA.EF.Queries
 {
-    internal sealed class PostByUrlSlugQueryRunner : IQueryRunner<PostByUrlSlugQuery, Post>
+    internal sealed class PostByUrlSlugQueryRunner : IQueryRunner<PostByUrlSlugQuery, Post?>
     {
         private readonly DAContext _dbContext;
 
@@ -14,14 +14,14 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Queries
             _dbContext = dbContext;
         }
 
-        public async Task<Post> ExecuteAsync(PostByUrlSlugQuery query, CancellationToken token)
+        public async Task<Post?> ExecuteAsync(PostByUrlSlugQuery query, CancellationToken token)
         {
             var dbPost = await _dbContext.Posts
                 .Include(p => p.Category)
                 .Include(p => p.Author)
                 .Include(p => p.PostTags)
                 .ThenInclude(pt => pt.Tag)
-                .SingleAsync(p => p.UrlSlug == query.UrlSlug);
+                .SingleOrDefaultAsync(p => p.UrlSlug == query.UrlSlug, token);
 
             return dbPost;
         }

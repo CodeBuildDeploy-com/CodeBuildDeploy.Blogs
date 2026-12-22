@@ -9,26 +9,26 @@ using CodeBuildDeploy.Blogs.DA.Queries;
 
 namespace CodeBuildDeploy.Blogs.BusinessLogic.Handlers
 {
-    internal sealed class GetPostByUrlSlugRequestHandler : IRequestHandler<GetPostByUrlSlugRequest, Post>
+    internal sealed class GetPostByUrlSlugRequestHandler : IRequestHandler<GetPostByUrlSlugRequest, Post?>
     {
         private readonly ILogger<GetPostByUrlSlugRequestHandler> _logger;
 
         private readonly IMapper _mapper;
 
-        private readonly IQueryRunner<PostByUrlSlugQuery, DA.Entities.Post> _queryRunner;
+        private readonly IQueryRunner<PostByUrlSlugQuery, DA.Entities.Post?> _queryRunner;
 
-        public GetPostByUrlSlugRequestHandler(IQueryRunner<PostByUrlSlugQuery, DA.Entities.Post> queryRunner, IMapper mapper, ILogger<GetPostByUrlSlugRequestHandler> logger)
+        public GetPostByUrlSlugRequestHandler(IQueryRunner<PostByUrlSlugQuery, DA.Entities.Post?> queryRunner, IMapper mapper, ILogger<GetPostByUrlSlugRequestHandler> logger)
         {
             _queryRunner = queryRunner;
             _mapper = mapper;
             _logger = logger;
         }
 
-        public async Task<Post> Handle(GetPostByUrlSlugRequest request, CancellationToken cancellationToken)
+        public async Task<Post?> Handle(GetPostByUrlSlugRequest request, CancellationToken cancellationToken)
         {
             var dbPost = await _queryRunner.ExecuteAsync(new PostByUrlSlugQuery(request.UrlSlug), cancellationToken);
 
-            return _mapper.Map<Post>(dbPost);
+            return dbPost == null ? null : _mapper.Map<Post>(dbPost);
         }
     }
 }

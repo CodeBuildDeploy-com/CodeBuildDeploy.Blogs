@@ -6,20 +6,6 @@
         {
             return
             [
-                new() { 
-                    Id = new Guid("30c34d37-a663-4879-a294-e1b78431d611"), 
-                    Title = "Libraries",
-                    ShortDescription = "Libraries you may like",
-                    Description = "This section lists libraries I often use. These range from logging frameworks to testing tools used for testing / mocking etc.",
-                    Content = "Libraries",
-                    Published = true,
-                    PostedOn = DateTime.Parse("2015-03-31 00:00:00"),
-                    Modified = DateTime.Parse("2015-03-31 00:00:00"),
-                    AuthorId = Authors.MarkPollardId,
-                    CategoryId = Categories.WorkstationSetupId,
-                    Rank = 70,
-                    UrlSlug = "Libraries" },
-                
                 new() {
                     Id = new Guid("26d005b9-5505-4646-9194-cd8358817ac8"),
                     Title = "Tools",

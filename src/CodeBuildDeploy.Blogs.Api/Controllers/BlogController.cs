@@ -48,9 +48,9 @@ public class BlogController : ControllerBase
     [HttpGet(Name = "GetPostByUrlSlug")]
     public async Task<ActionResult<Post>> GetPostByUrlSlug(string urlSlug)
     {
-        var posts = await _mediator.Send(new GetPostByUrlSlugRequest(urlSlug));
+        var post = await _mediator.Send(new GetPostByUrlSlugRequest(urlSlug));
 
-        return Ok(posts);
+        return post == null ? NotFound() : Ok(post);
     }
 
     [HttpGet(Name = "GetTotalPosts")]

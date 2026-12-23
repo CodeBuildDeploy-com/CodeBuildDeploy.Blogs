@@ -17,12 +17,31 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                 name: "blg");
 
             migrationBuilder.CreateTable(
+                name: "Author",
+                schema: "blg",
+                columns: table => new
+                {
+                    Id = table.Column<Guid>(type: "uniqueidentifier", nullable: false),
+                    Name = table.Column<string>(type: "nvarchar(40)", maxLength: 40, nullable: false),
+                    Biography = table.Column<string>(type: "nvarchar(2000)", maxLength: 2000, nullable: true),
+                    AvatarPath = table.Column<string>(type: "nvarchar(200)", maxLength: 200, nullable: true),
+                    LinkedInUrl = table.Column<string>(type: "nvarchar(400)", maxLength: 400, nullable: true),
+                    TwitterUrl = table.Column<string>(type: "nvarchar(400)", maxLength: 400, nullable: true),
+                    FacebookUrl = table.Column<string>(type: "nvarchar(400)", maxLength: 400, nullable: true)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Author", x => x.Id);
+                });
+
+            migrationBuilder.CreateTable(
                 name: "Category",
                 schema: "blg",
                 columns: table => new
                 {
                     Id = table.Column<Guid>(type: "uniqueidentifier", nullable: false),
                     Name = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
+                    Rank = table.Column<int>(type: "int", nullable: true),
                     Description = table.Column<string>(type: "nvarchar(400)", maxLength: 400, nullable: false)
                 },
                 constraints: table =>
@@ -56,14 +75,22 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                     Description = table.Column<string>(type: "nvarchar(300)", maxLength: 300, nullable: false),
                     Content = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Published = table.Column<bool>(type: "bit", nullable: false),
+                    Rank = table.Column<int>(type: "int", nullable: true),
                     PostedOn = table.Column<DateTime>(type: "datetime2", nullable: false),
                     Modified = table.Column<DateTime>(type: "datetime2", nullable: true),
-                    Author = table.Column<string>(type: "nvarchar(40)", maxLength: 40, nullable: false),
+                    Author_Id = table.Column<Guid>(type: "uniqueidentifier", nullable: false),
                     Category_Id = table.Column<Guid>(type: "uniqueidentifier", nullable: false)
                 },
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_Post", x => x.Id);
+                    table.ForeignKey(
+                        name: "FK_Post_Author_Author_Id",
+                        column: x => x.Author_Id,
+                        principalSchema: "blg",
+                        principalTable: "Author",
+                        principalColumn: "Id",
+                        onDelete: ReferentialAction.Restrict);
                     table.ForeignKey(
                         name: "FK_Post_Category_Category_Id",
                         column: x => x.Category_Id,
@@ -102,12 +129,23 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
 
             migrationBuilder.InsertData(
                 schema: "blg",
-                table: "Category",
-                columns: new[] { "Id", "Description", "Name" },
+                table: "Author",
+                columns: new[] { "Id", "AvatarPath", "Biography", "FacebookUrl", "LinkedInUrl", "Name", "TwitterUrl" },
                 values: new object[,]
                 {
-                    { new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"), "Articles talking about how we like to deliver software here at CodeBuildDeploy, using the CodeBuildDeploy software as an example / POC delivery project. Includes key areas and concepts such as Continuous Delivery, DevOps Cultures, Automation, Continuous Improvement, Software Engineering Practices and all things Software Delivery.", "Software Delivery" },
-                    { new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "An engineers workstation setup is an imperative part of their capability to deliver software effectively, comfortably and productively. This section details the setups of the CodeBuildDeploy family. It includes articles on how to setup tools that we find useful.", "Workstation Setup" }
+                    { new Guid("1e7c80bb-eaaa-4d36-9e28-573bf9c0e3d4"), "/img/about/andrew.white.png", "A highly motivated Senior Software Engineer, Andrew has a wide range of commercial experience in designing, developing, deploying, maintaining, and supporting a variety of systems. He is focused on quality of delivery, continually looking for opportunities to improve across the full software delivery lifecycle.\n\nAndrew has extensive knowledge of the Microsoft development ecosystem having worked with all versions of the .NET platform to develop enterprise applications.", null, null, "Andy White", null },
+                    { new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), "/img/about/me-profile-sm.jpg", "I am a senior software engineering and technical leader / Microsoft technologies technical architect, with a strong passion for continuous delivery. I am a firm believer in empowered teams with true DevOps cultures. I encourage responsibility over role, high quality and full stack engineers, showing ownership of the software and its behaviour, end to end, from requirements maturing all the way through to its continual and successful running in Production.", "https://www.facebook.com/m4rkpollard", "https://www.linkedin.com/in/mark-pollard-351aa163", "Mark Pollard", "https://twitter.com/m4rk5" }
+                });
+
+            migrationBuilder.InsertData(
+                schema: "blg",
+                table: "Category",
+                columns: new[] { "Id", "Description", "Name", "Rank" },
+                values: new object[,]
+                {
+                    { new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"), "Articles talking about how we like to deliver software here at CodeBuildDeploy, using the CodeBuildDeploy software as an example / POC delivery project.\n\nIncludes key areas and concepts such as Continuous Delivery, DevOps Cultures, Automation, Continuous Improvement, Software Engineering Practices and all things Software Delivery.", "Software Delivery", 10 },
+                    { new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"), "Working from home is a big part of software delivery today. A HomeLab gives me a place to try out the tools and practices I use to build, deploy and run software.\n\nHere’s how I set up my network, run development environments on Proxmox and connect the lab to Azure for CodeBuildDeploy.", "HomeLab Setup", 20 },
+                    { new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "An engineers workstation setup is an imperative part of their capability to deliver software effectively, comfortably and productively.\n\nThis section details the setups of the CodeBuildDeploy family. It includes articles on how to setup tools that we find useful.", "Workstation Setup", 30 }
                 });
 
             migrationBuilder.InsertData(
@@ -117,15 +155,26 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                 values: new object[,]
                 {
                     { new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa"), "Linux Operating System'", "Linux" },
+                    { new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f"), "Proxmox Virtual Environment", "Proxmox" },
+                    { new Guid("1e82ea7d-e3a9-4911-b8c0-2a632bbba34a"), "Linux Containers", "LXC" },
                     { new Guid("2a0b3209-f46c-45fe-b7d6-8824a09f9504"), "PowerShell Core and Windows PowerShell", "PowerShell" },
                     { new Guid("313135f2-aa40-481b-9646-0e30052b5462"), "Microsoft .Net Framework", ".NET" },
                     { new Guid("37519618-949c-48dd-a099-9f991b950ada"), "Kubernetes / K8s, used for automating deployment, scaling, and management of containers", "Kubernetes" },
+                    { new Guid("41f7feda-af81-4e8c-85bf-0c33188bfeb3"), "Packaging and deploying Kubernetes applications", "Helm" },
+                    { new Guid("451c526e-fa0e-42ca-a347-912131719bd5"), "NGINX and Nginx Proxy Manager", "NGINX" },
                     { new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711"), "Windows Operating System", "Windows" },
                     { new Guid("48306da3-dab0-4b0e-b063-0acbaf126891"), "Tracking and planning of project issues", "Issue Management" },
+                    { new Guid("5feaaaff-76c9-4376-8ba7-af5314f4721d"), "Infrastructure as code with Terraform", "Terraform" },
                     { new Guid("6961e675-7008-46a5-a75d-1c473ada45ea"), "Git Source Control", "Git" },
+                    { new Guid("716cfff3-594a-4074-875b-d5b958807910"), "WireGuard VPN tunnels", "WireGuard" },
                     { new Guid("73dd1c87-742e-4154-b88d-7c2077b90151"), "Unix based Operating System", "UNIX" },
+                    { new Guid("79215531-adc8-4635-8777-b1a859eee870"), "Routing, switching and network infrastructure", "Network" },
                     { new Guid("79adf12b-1c17-42c9-9d44-5cce1b9f3c82"), "Ansible Automation", "Ansible" },
                     { new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7"), "Docker Containers", "Containers" },
+                    { new Guid("9dd59d5f-d44e-4cc1-b16b-ef4ed12688e6"), "FriendlyElec firmware based on OpenWrt", "FriendlyWrt" },
+                    { new Guid("a5b98f7f-be9e-4bf7-9645-db7c5a1aa1f2"), "Network-wide DNS filtering", "Pi-hole" },
+                    { new Guid("becbd21d-f175-48fa-a0b1-473920a72709"), "Domain Name System and recursive resolvers", "DNS" },
+                    { new Guid("f02e7311-6c1c-497b-a9f9-7a55132c517b"), "Azure DevOps pipelines and deployments", "Azure DevOps" },
                     { new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2"), "Azure Cloud", "Azure" },
                     { new Guid("f5bc44bf-f42e-447d-8bed-ee6aa59061e3"), "Python scripting language", "Python" },
                     { new Guid("f7e79415-98c9-46ab-a51e-7afd7fbd9c8a"), "Microsoft ASP.NET", "ASP.NET" }
@@ -134,18 +183,21 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
             migrationBuilder.InsertData(
                 schema: "blg",
                 table: "Post",
-                columns: new[] { "Id", "Author", "Category_Id", "Content", "Description", "Modified", "PostedOn", "Published", "ShortDescription", "Title", "UrlSlug" },
+                columns: new[] { "Id", "Author_Id", "Category_Id", "Content", "Description", "Modified", "PostedOn", "Published", "Rank", "ShortDescription", "Title", "UrlSlug" },
                 values: new object[,]
                 {
-                    { new Guid("0b7fe257-0429-4da1-94a2-89dbaa0aa583"), "Mark Pollard", new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "WSLInterop", "Read how to seamlessly call Linux commands, such as grep, directly from Powershell on you Windows machine.", new DateTime(2024, 6, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2019, 10, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "Linux commands on Windows", "WSL Interop", "WSLInterop" },
-                    { new Guid("26d005b9-5505-4646-9194-cd8358817ac8"), "Mark Pollard", new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "Tools", "This section lists the tools I frequently use. Some are development tools others utility tools making general day to day working easier.", new DateTime(2024, 6, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "My favourite software tools", "Tools", "Tools" },
-                    { new Guid("30c34d37-a663-4879-a294-e1b78431d611"), "Mark Pollard", new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "Libraries", "This section lists libraries I often use. These range from logging frameworks to testing tools used for testing / mocking etc.", new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "Libraries you may like", "Libraries", "Libraries" },
-                    { new Guid("3e54714a-521d-484c-871c-a85ab52642ea"), "Mark Pollard", new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"), "TrunkBasedDev", "Trunk Based Development is a branching strategy that operates with no long-running branches. Commits are made directly on main and releases come from builds of main.", new DateTime(2021, 10, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2021, 10, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "Trunk Based Development", "Trunk Based Development", "TrunkBasedDev" },
-                    { new Guid("6181d9cc-ef13-42b3-aa66-ef2dc5b54fae"), "Andrew White", new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"), "ZeroBugs", "It is impossible for software engineers to continuously produce bug-free, production ready code. Bugs will always exist. This article is about how we effectively handle such issues, acheiving a state of zero bugs backlog.", new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "Delete all the bugs from your backlog, now!", "Zero Bugs", "ZeroBugs" },
-                    { new Guid("c5fecdc6-549a-41ce-ad63-fc8db2ab4e01"), "Mark Pollard", new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "MyShell", "Having fun customizing my terminal and making my prompt look awesome, with Oh my Posh 3 and Nerd fonts.", new DateTime(2024, 6, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2024, 6, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "Having fun customizing my PowerShell terminal", "Oh MY Shell", "MyShell" },
-                    { new Guid("ca8d885a-3a24-4c5b-bb33-61a7956b8996"), "Mark Pollard", new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "PowerShellRemoting", "This section talks about how to enable and work with powershell remoting.", new DateTime(2015, 5, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2015, 5, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "Enable and work with powershell remoting", "PowerShell Remoting", "PowerShellRemoting" },
-                    { new Guid("d1ef2a8d-07bd-49cf-a785-a727567e9fc9"), "Mark Pollard", new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "WslAnsible", "Read how to setup Ansible on Windows Subsystem for Linux, including setting up for seamlessly calling from windows powershell.", new DateTime(2024, 6, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2019, 10, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "Setting up Ansible on WSL", "Ansible on WSL", "WslAnsible" },
-                    { new Guid("d8632d22-eb92-41a6-b3c4-dc1235846084"), "Mark Pollard", new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"), "DevOpsCLI", "A container configured with all the CLI tools, scripts and extensions, a full stack DevOps cultured engineer needs for managing Azure environments resources such as AKS clusters.", new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), true, "Azure Envs CLI container for DevOps teams", "Azure Envs CLI container", "devops-cli-azenvs" }
+                    { new Guid("0b7fe257-0429-4da1-94a2-89dbaa0aa583"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "WSLInterop", "Read how to seamlessly call Linux commands, such as grep, directly from Powershell on you Windows machine.", new DateTime(2024, 6, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2019, 10, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 40, "Linux commands on Windows", "WSL Interop", "WSLInterop" },
+                    { new Guid("26d005b9-5505-4646-9194-cd8358817ac8"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "Tools", "This section lists the tools I frequently use. Some are development tools others utility tools making general day to day working easier.", new DateTime(2026, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2015, 3, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 60, "My favourite software tools", "Tools", "Tools" },
+                    { new Guid("3e54714a-521d-484c-871c-a85ab52642ea"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"), "TrunkBasedDev", "Trunk Based Development is a branching strategy that operates with no long-running branches. Commits are made directly on main and releases come from builds of main.", new DateTime(2024, 6, 8, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2021, 10, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 30, "Trunk Based Development", "Trunk Based Development", "TrunkBasedDev" },
+                    { new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"), "HomeLabProxmoxCluster", "How I use a three-node Proxmox cluster to run home automation, media services, cameras and development workstations.", new DateTime(2026, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2026, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 20, "Virtualization, storage and backups", "Proxmox cluster", "homelab-proxmox-cluster" },
+                    { new Guid("6181d9cc-ef13-42b3-aa66-ef2dc5b54fae"), new Guid("1e7c80bb-eaaa-4d36-9e28-573bf9c0e3d4"), new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"), "ZeroBugs", "It is impossible for software engineers to continuously produce bug-free, production ready code. Bugs will always exist. This article is about how we effectively handle such issues, acheiving a state of zero bugs backlog.", new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 20, "Delete all the bugs from your backlog, now!", "Zero Bugs", "ZeroBugs" },
+                    { new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"), "HomeLabAzureInfrastructure", "How I provision CodeBuildDeploy on Azure with Terraform and deploy the application to Kubernetes with Helm.", new DateTime(2026, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2026, 11, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 30, "Terraform, Azure DevOps and AKS", "Azure Infrastructure", "homelab-azure-infrastructure" },
+                    { new Guid("c5fecdc6-549a-41ce-ad63-fc8db2ab4e01"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "MyShell", "Having fun customizing my terminal and making my prompt look awesome, with Oh my Posh 3 and Nerd fonts.", new DateTime(2026, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2024, 6, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 20, "Having fun customizing my PowerShell terminal", "Oh MY Shell", "MyShell" },
+                    { new Guid("ca8d885a-3a24-4c5b-bb33-61a7956b8996"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "PowerShellRemoting", "This section talks about how to enable and work with powershell remoting.", new DateTime(2015, 5, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2015, 5, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 50, "Enable and work with powershell remoting", "PowerShell Remoting", "PowerShellRemoting" },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"), "HomeLabNetworkAndEdge", "The heart of the HomeLab setup is a NanoPI R6s router, running FriendlyElecs OpenWRT variant, WireGuard, Docker, Pi-Hole, NGinx, a secondary PI-Hole on a Raspberry PI 3, all supporting both the 2.5Gb office and 1Gb house networks", new DateTime(2026, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2026, 3, 29, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 10, "Homelab routing, DNS and private ingress", "Network and edge", "homelab-network-and-edge" },
+                    { new Guid("d1ef2a8d-07bd-49cf-a785-a727567e9fc9"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "WslAnsible", "Read how to setup Ansible on Windows Subsystem for Linux, including setting up for seamlessly calling from windows powershell.", new DateTime(2024, 6, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2019, 10, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 30, "Setting up Ansible on WSL", "Ansible on WSL", "WslAnsible" },
+                    { new Guid("d8632d22-eb92-41a6-b3c4-dc1235846084"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"), "DevOpsCLI", "A container configured with all the CLI tools, scripts and extensions, a full stack DevOps cultured engineer needs for managing Azure environments resources such as AKS clusters.", new DateTime(2026, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2024, 6, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 10, "Azure Envs CLI container for DevOps teams", "Azure Envs CLI container", "devops-cli-azenvs" },
+                    { new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "MacThemeOnUbuntu", "How I set up WhiteSur on Ubuntu 26.04 and wrote a Bash command to switch GNOME Shell, GTK apps and icons together.", new DateTime(2026, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2026, 12, 13, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 10, "Switching WhiteSur between light and dark", "Mac theme on Ubuntu", "mac-theme-on-ubuntu" }
                 });
 
             migrationBuilder.InsertData(
@@ -159,10 +211,28 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                     { new Guid("0b7fe257-0429-4da1-94a2-89dbaa0aa583"), new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711") },
                     { new Guid("0b7fe257-0429-4da1-94a2-89dbaa0aa583"), new Guid("73dd1c87-742e-4154-b88d-7c2077b90151") },
                     { new Guid("3e54714a-521d-484c-871c-a85ab52642ea"), new Guid("6961e675-7008-46a5-a75d-1c473ada45ea") },
+                    { new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa") },
+                    { new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f") },
+                    { new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), new Guid("1e82ea7d-e3a9-4911-b8c0-2a632bbba34a") },
+                    { new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7") },
                     { new Guid("6181d9cc-ef13-42b3-aa66-ef2dc5b54fae"), new Guid("48306da3-dab0-4b0e-b063-0acbaf126891") },
+                    { new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), new Guid("37519618-949c-48dd-a099-9f991b950ada") },
+                    { new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), new Guid("41f7feda-af81-4e8c-85bf-0c33188bfeb3") },
+                    { new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), new Guid("5feaaaff-76c9-4376-8ba7-af5314f4721d") },
+                    { new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7") },
+                    { new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), new Guid("f02e7311-6c1c-497b-a9f9-7a55132c517b") },
+                    { new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2") },
                     { new Guid("c5fecdc6-549a-41ce-ad63-fc8db2ab4e01"), new Guid("2a0b3209-f46c-45fe-b7d6-8824a09f9504") },
                     { new Guid("ca8d885a-3a24-4c5b-bb33-61a7956b8996"), new Guid("2a0b3209-f46c-45fe-b7d6-8824a09f9504") },
                     { new Guid("ca8d885a-3a24-4c5b-bb33-61a7956b8996"), new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711") },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa") },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("451c526e-fa0e-42ca-a347-912131719bd5") },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("716cfff3-594a-4074-875b-d5b958807910") },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("79215531-adc8-4635-8777-b1a859eee870") },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7") },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("9dd59d5f-d44e-4cc1-b16b-ef4ed12688e6") },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("a5b98f7f-be9e-4bf7-9645-db7c5a1aa1f2") },
+                    { new Guid("cd018418-5306-418e-9469-d137d38f3395"), new Guid("becbd21d-f175-48fa-a0b1-473920a72709") },
                     { new Guid("d1ef2a8d-07bd-49cf-a785-a727567e9fc9"), new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa") },
                     { new Guid("d1ef2a8d-07bd-49cf-a785-a727567e9fc9"), new Guid("2a0b3209-f46c-45fe-b7d6-8824a09f9504") },
                     { new Guid("d1ef2a8d-07bd-49cf-a785-a727567e9fc9"), new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711") },
@@ -173,8 +243,15 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                     { new Guid("d8632d22-eb92-41a6-b3c4-dc1235846084"), new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711") },
                     { new Guid("d8632d22-eb92-41a6-b3c4-dc1235846084"), new Guid("73dd1c87-742e-4154-b88d-7c2077b90151") },
                     { new Guid("d8632d22-eb92-41a6-b3c4-dc1235846084"), new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7") },
-                    { new Guid("d8632d22-eb92-41a6-b3c4-dc1235846084"), new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2") }
+                    { new Guid("d8632d22-eb92-41a6-b3c4-dc1235846084"), new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2") },
+                    { new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"), new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa") }
                 });
+
+            migrationBuilder.CreateIndex(
+                name: "IX_Post_Author_Id",
+                schema: "blg",
+                table: "Post",
+                column: "Author_Id");
 
             migrationBuilder.CreateIndex(
                 name: "IX_Post_Category_Id",
@@ -202,6 +279,10 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
 
             migrationBuilder.DropTable(
                 name: "Tag",
+                schema: "blg");
+
+            migrationBuilder.DropTable(
+                name: "Author",
                 schema: "blg");
 
             migrationBuilder.DropTable(

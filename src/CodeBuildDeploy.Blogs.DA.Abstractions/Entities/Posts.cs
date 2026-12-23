@@ -123,8 +123,8 @@
                 {
                     Id = new Guid("cd018418-5306-418e-9469-d137d38f3395"),
                     Title = "Network and edge",
-                    ShortDescription = "Routing, DNS and private ingress",
-                    Description = "How I run the HomeLab network and publish the CodeBuildDeploy dev sites through a private connection to Azure.",
+                    ShortDescription = "Homelab routing, DNS and private ingress",
+                    Description = "The heart of the HomeLab setup is a NanoPI R6s router, running FriendlyElecs OpenWRT variant, WireGuard, Docker, Pi-Hole, NGinx, a secondary PI-Hole on a Raspberry PI 3, all supporting both the 2.5Gb office and 1Gb house networks",
                     Content = "HomeLabNetworkAndEdge",
                     Published = true,
                     PostedOn = new DateTime(2026, 3, 29),

@@ -139,8 +139,8 @@
                 {
                     Id = new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"),
                     Title = "Proxmox cluster",
-                    ShortDescription = "Virtualization, storage and backups",
-                    Description = "How I use a three-node Proxmox cluster to run home automation, media services, cameras and development workstations.",
+                    ShortDescription = "HomeLab Proxmox cluster setup",
+                    Description = "The HomeLabs three-node Proxmox cluster, runs home automation, media services, surveillance and workstations",
                     Content = "HomeLabProxmoxCluster",
                     Published = true,
                     PostedOn = new DateTime(2026, 1, 3),

@@ -60,7 +60,7 @@ docker compose up -d --build
 The services use entity framework migrations code first to manage their associated schemas. 
 The services have a dedicated project for the migrations code which builds a container that can be run against the appropriate database.
 
-The `InitialCreate` migration now creates the current Blogs schema and seed data in a single step. It retains migration ID `20240523111930_InitialCreate` so existing databases that have applied the previous migration chain through `20261223114529_UpdateNetworkAndEdgeDescriptions` recognise the baseline as applied. Existing migration history rows can be retained. The SQL script is intended for new databases. Databases behind that state should first be upgraded using the previous migration chain.
+The `InitialCreate` migration creates the current Blogs schema and seed data in a single step. It retains migration ID `20240523111930_InitialCreate` so existing databases that have applied the previous migration chain through `20261226160931_AddDoraPost` recognise the baseline as applied. Keep their existing migration history rows. Use the SQL script for new databases. To upgrade a database behind that state, first run the previous migration chain from Blogs `1.1.110` or commit `5f34ba5`.
 
 ## Creating Migrations
 
@@ -87,4 +87,4 @@ Running the 'finalMigration' target of the docker container will execute the mig
 ```bash
 FEED_ACCESSTOKEN=Access_Token_To_AzureDevOps_Feeds
 ConnectionStrings__BlogMigrationConnection=Admin_Connection_String_For_Running_Migrations
-``` 
+```

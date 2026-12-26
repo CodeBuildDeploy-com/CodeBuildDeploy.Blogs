@@ -30,7 +30,13 @@
                 new() { Id = new Guid("1e82ea7d-e3a9-4911-b8c0-2a632bbba34a"), Name = "LXC", Description = "Linux Containers" },
                 new() { Id = new Guid("5feaaaff-76c9-4376-8ba7-af5314f4721d"), Name = "Terraform", Description = "Infrastructure as code with Terraform" },
                 new() { Id = new Guid("f02e7311-6c1c-497b-a9f9-7a55132c517b"), Name = "Azure DevOps", Description = "Azure DevOps pipelines and deployments" },
-                new() { Id = new Guid("41f7feda-af81-4e8c-85bf-0c33188bfeb3"), Name = "Helm", Description = "Packaging and deploying Kubernetes applications" }
+                new() { Id = new Guid("41f7feda-af81-4e8c-85bf-0c33188bfeb3"), Name = "Helm", Description = "Packaging and deploying Kubernetes applications" },
+                new() { Id = new Guid("260bdd07-b95f-469b-a58a-ff3c02223ff7"), Name = "WSL", Description = "Windows Subsystem for Linux" },
+                new() { Id = new Guid("3e206ed5-3029-4883-bd83-34ee90c96745"), Name = "Oh My Posh", Description = "Oh My Posh shell prompt themes" },
+                new() { Id = new Guid("7000cfed-9064-4de6-a9d2-2cddd72af083"), Name = "GNOME", Description = "GNOME desktop and shell customization" },
+                new() { Id = new Guid("88131551-e717-47f9-b33d-b985427ae9ee"), Name = "SSH", Description = "Secure Shell and OpenSSH" },
+                new() { Id = new Guid("f185d5ed-dd0f-44ad-a693-d8b95d23ec54"), Name = "Codex", Description = "OpenAI Codex and its command-line interface" },
+                new() { Id = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33"), Name = "kmscon", Description = "Linux userspace virtual console" }
             ];
         }
     }

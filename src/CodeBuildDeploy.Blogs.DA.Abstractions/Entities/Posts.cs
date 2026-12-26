@@ -185,6 +185,22 @@
 
                 new()
                 {
+                    Id = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
+                    Title = "SSH server on Windows",
+                    ShortDescription = "Windows OpenSSH and PowerShell over SSH",
+                    Description = "Set up Windows 11's built-in OpenSSH Server feature, use PowerShell 7 as the SSH shell, and fix the Codex launcher for remote sessions.",
+                    Content = "WindowsSshServer",
+                    Published = true,
+                    PostedOn = new DateTime(2021, 12, 25),
+                    Modified = new DateTime(2026, 10, 3),
+                    AuthorId = Authors.MarkPollardId,
+                    CategoryId = Categories.WorkstationSetupId,
+                    Rank = 55,
+                    UrlSlug = "windows-ssh-server"
+                },
+
+                new()
+                {
                     Id = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
                     Title = "Mac theme on Ubuntu",
                     ShortDescription = "Switching WhiteSur between light and dark",

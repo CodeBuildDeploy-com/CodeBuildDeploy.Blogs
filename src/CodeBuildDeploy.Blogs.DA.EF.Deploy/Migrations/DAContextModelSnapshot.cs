@@ -366,6 +366,21 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         },
                         new
                         {
+                            Id = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
+                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
+                            CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
+                            Content = "WindowsSshServer",
+                            Description = "Set up Windows 11's built-in OpenSSH Server feature, use PowerShell 7 as the SSH shell, and fix the Codex launcher for remote sessions.",
+                            Modified = new DateTime(2026, 10, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2021, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Published = true,
+                            Rank = 55,
+                            ShortDescription = "Windows OpenSSH and PowerShell over SSH",
+                            Title = "SSH server on Windows",
+                            UrlSlug = "windows-ssh-server"
+                        },
+                        new
+                        {
                             Id = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
                             AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
                             CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
@@ -597,6 +612,91 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         {
                             PostId = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
                             TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa")
+                        },
+                        new
+                        {
+                            PostId = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
+                            TagId = new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711")
+                        },
+                        new
+                        {
+                            PostId = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
+                            TagId = new Guid("2a0b3209-f46c-45fe-b7d6-8824a09f9504")
+                        },
+                        new
+                        {
+                            PostId = new Guid("26d005b9-5505-4646-9194-cd8358817ac8"),
+                            TagId = new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711")
+                        },
+                        new
+                        {
+                            PostId = new Guid("26d005b9-5505-4646-9194-cd8358817ac8"),
+                            TagId = new Guid("6961e675-7008-46a5-a75d-1c473ada45ea")
+                        },
+                        new
+                        {
+                            PostId = new Guid("26d005b9-5505-4646-9194-cd8358817ac8"),
+                            TagId = new Guid("2a0b3209-f46c-45fe-b7d6-8824a09f9504")
+                        },
+                        new
+                        {
+                            PostId = new Guid("26d005b9-5505-4646-9194-cd8358817ac8"),
+                            TagId = new Guid("260bdd07-b95f-469b-a58a-ff3c02223ff7")
+                        },
+                        new
+                        {
+                            PostId = new Guid("26d005b9-5505-4646-9194-cd8358817ac8"),
+                            TagId = new Guid("f185d5ed-dd0f-44ad-a693-d8b95d23ec54")
+                        },
+                        new
+                        {
+                            PostId = new Guid("0b7fe257-0429-4da1-94a2-89dbaa0aa583"),
+                            TagId = new Guid("260bdd07-b95f-469b-a58a-ff3c02223ff7")
+                        },
+                        new
+                        {
+                            PostId = new Guid("d1ef2a8d-07bd-49cf-a785-a727567e9fc9"),
+                            TagId = new Guid("260bdd07-b95f-469b-a58a-ff3c02223ff7")
+                        },
+                        new
+                        {
+                            PostId = new Guid("c5fecdc6-549a-41ce-ad63-fc8db2ab4e01"),
+                            TagId = new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711")
+                        },
+                        new
+                        {
+                            PostId = new Guid("c5fecdc6-549a-41ce-ad63-fc8db2ab4e01"),
+                            TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa")
+                        },
+                        new
+                        {
+                            PostId = new Guid("c5fecdc6-549a-41ce-ad63-fc8db2ab4e01"),
+                            TagId = new Guid("260bdd07-b95f-469b-a58a-ff3c02223ff7")
+                        },
+                        new
+                        {
+                            PostId = new Guid("c5fecdc6-549a-41ce-ad63-fc8db2ab4e01"),
+                            TagId = new Guid("3e206ed5-3029-4883-bd83-34ee90c96745")
+                        },
+                        new
+                        {
+                            PostId = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
+                            TagId = new Guid("7000cfed-9064-4de6-a9d2-2cddd72af083")
+                        },
+                        new
+                        {
+                            PostId = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
+                            TagId = new Guid("88131551-e717-47f9-b33d-b985427ae9ee")
+                        },
+                        new
+                        {
+                            PostId = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
+                            TagId = new Guid("f185d5ed-dd0f-44ad-a693-d8b95d23ec54")
+                        },
+                        new
+                        {
+                            PostId = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
+                            TagId = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33")
                         });
                 });
 
@@ -770,6 +870,42 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Id = new Guid("41f7feda-af81-4e8c-85bf-0c33188bfeb3"),
                             Description = "Packaging and deploying Kubernetes applications",
                             Name = "Helm"
+                        },
+                        new
+                        {
+                            Id = new Guid("260bdd07-b95f-469b-a58a-ff3c02223ff7"),
+                            Description = "Windows Subsystem for Linux",
+                            Name = "WSL"
+                        },
+                        new
+                        {
+                            Id = new Guid("3e206ed5-3029-4883-bd83-34ee90c96745"),
+                            Description = "Oh My Posh shell prompt themes",
+                            Name = "Oh My Posh"
+                        },
+                        new
+                        {
+                            Id = new Guid("7000cfed-9064-4de6-a9d2-2cddd72af083"),
+                            Description = "GNOME desktop and shell customization",
+                            Name = "GNOME"
+                        },
+                        new
+                        {
+                            Id = new Guid("88131551-e717-47f9-b33d-b985427ae9ee"),
+                            Description = "Secure Shell and OpenSSH",
+                            Name = "SSH"
+                        },
+                        new
+                        {
+                            Id = new Guid("f185d5ed-dd0f-44ad-a693-d8b95d23ec54"),
+                            Description = "OpenAI Codex and its command-line interface",
+                            Name = "Codex"
+                        },
+                        new
+                        {
+                            Id = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33"),
+                            Description = "Linux userspace virtual console",
+                            Name = "kmscon"
                         });
                 });
 

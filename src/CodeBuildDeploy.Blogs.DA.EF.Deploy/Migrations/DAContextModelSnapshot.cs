@@ -310,7 +310,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
                             CategoryId = new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"),
                             Content = "Dora",
-                            Description = "Use the four DORA metrics and release batch size to spot waterfall-style handoffs and assess whether continuous delivery helps your team ship smaller changes safely.",
+                            Description = "Use the four DORA metrics and release batch size to spot waterfall-style handoffs and help assess whether your team is acheiving continuous delivery, shipping smaller changes safely.",
                             Modified = new DateTime(2022, 12, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2019, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,

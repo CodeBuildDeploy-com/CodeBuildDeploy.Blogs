@@ -306,6 +306,21 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         },
                         new
                         {
+                            Id = new Guid("ba35a94b-5d7b-4763-86b1-b6bb8c8104e7"),
+                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
+                            CategoryId = new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"),
+                            Content = "Dora",
+                            Description = "Use the four DORA metrics and release batch size to spot waterfall-style handoffs and assess whether continuous delivery helps your team ship smaller changes safely.",
+                            Modified = new DateTime(2022, 12, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2019, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Published = true,
+                            Rank = 40,
+                            ShortDescription = "Use DORA to ship smaller changes",
+                            Title = "DORA",
+                            UrlSlug = "dora"
+                        },
+                        new
+                        {
                             Id = new Guid("cd018418-5306-418e-9469-d137d38f3395"),
                             AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
                             CategoryId = new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"),
@@ -697,6 +712,11 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         {
                             PostId = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
                             TagId = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33")
+                        },
+                        new
+                        {
+                            PostId = new Guid("ba35a94b-5d7b-4763-86b1-b6bb8c8104e7"),
+                            TagId = new Guid("af9d459c-cd32-434f-b500-fc2c0f917ef7")
                         });
                 });
 
@@ -906,6 +926,12 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Id = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33"),
                             Description = "Linux userspace virtual console",
                             Name = "kmscon"
+                        },
+                        new
+                        {
+                            Id = new Guid("af9d459c-cd32-434f-b500-fc2c0f917ef7"),
+                            Description = "DevOps Research and Assessment and software delivery metrics",
+                            Name = "DORA"
                         });
                 });
 

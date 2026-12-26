@@ -121,6 +121,22 @@
 
                 new()
                 {
+                    Id = new Guid("ba35a94b-5d7b-4763-86b1-b6bb8c8104e7"),
+                    Title = "DORA",
+                    ShortDescription = "Use DORA to ship smaller changes",
+                    Description = "Use the four DORA metrics and release batch size to spot waterfall-style handoffs and help assess whether your team is acheiving continuous delivery, shipping smaller changes safely.",
+                    Content = "Dora",
+                    Published = true,
+                    PostedOn = new DateTime(2019, 12, 28),
+                    Modified = new DateTime(2022, 12, 31),
+                    AuthorId = Authors.MarkPollardId,
+                    CategoryId = Categories.SoftwareDeliveryId,
+                    Rank = 40,
+                    UrlSlug = "dora"
+                },
+
+                new()
+                {
                     Id = new Guid("cd018418-5306-418e-9469-d137d38f3395"),
                     Title = "Network and edge",
                     ShortDescription = "Homelab routing, DNS and private ingress",

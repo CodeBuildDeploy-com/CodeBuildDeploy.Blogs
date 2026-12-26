@@ -37,7 +37,9 @@
                 new() { Id = new Guid("88131551-e717-47f9-b33d-b985427ae9ee"), Name = "SSH", Description = "Secure Shell and OpenSSH" },
                 new() { Id = new Guid("f185d5ed-dd0f-44ad-a693-d8b95d23ec54"), Name = "Codex", Description = "OpenAI Codex and its command-line interface" },
                 new() { Id = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33"), Name = "kmscon", Description = "Linux userspace virtual console" },
-                new() { Id = new Guid("af9d459c-cd32-434f-b500-fc2c0f917ef7"), Name = "DORA", Description = "DevOps Research and Assessment and software delivery metrics" }
+                new() { Id = new Guid("af9d459c-cd32-434f-b500-fc2c0f917ef7"), Name = "DORA", Description = "DevOps Research and Assessment and software delivery metrics" },
+                new() { Id = new Guid("4d956b78-210d-400a-bd9a-d1278da64252"), Name = "Debian", Description = "Debian Linux distribution" },
+                new() { Id = new Guid("e13f38d0-5517-41f5-bdab-89b743709e90"), Name = "zsh", Description = "Z shell and shell configuration" }
             ];
         }
     }

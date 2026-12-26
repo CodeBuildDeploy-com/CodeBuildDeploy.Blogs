@@ -351,6 +351,21 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         },
                         new
                         {
+                            Id = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
+                            CategoryId = new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"),
+                            Content = "HomeLabManagementDevice",
+                            Description = "A Beelink BT3 Pro running Debian provides a local console and SSH access for maintaining the HomeLab, with zsh, kmscon, Git and Codex.",
+                            Modified = new DateTime(2026, 11, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2026, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Published = true,
+                            Rank = 40,
+                            ShortDescription = "A Beelink BT3 Pro for HomeLab maintenance",
+                            Title = "Management Device",
+                            UrlSlug = "homelab-management-device"
+                        },
+                        new
+                        {
                             Id = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
                             AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
                             CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
@@ -545,6 +560,11 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         },
                         new
                         {
+                            PostId = new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"),
+                            TagId = new Guid("9b4f494d-7621-483b-87a9-fbb68d480ff9")
+                        },
+                        new
+                        {
                             PostId = new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"),
                             TagId = new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2")
                         },
@@ -720,6 +740,12 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Id = new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f"),
                             Description = "Proxmox Virtual Environment",
                             Name = "Proxmox"
+                        },
+                        new
+                        {
+                            Id = new Guid("9b4f494d-7621-483b-87a9-fbb68d480ff9"),
+                            Description = "ZFS filesystems, storage pools and snapshots",
+                            Name = "ZFS"
                         },
                         new
                         {

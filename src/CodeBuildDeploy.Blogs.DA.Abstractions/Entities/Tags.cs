@@ -26,6 +26,7 @@
                 new() { Id = new Guid("451c526e-fa0e-42ca-a347-912131719bd5"), Name = "NGINX", Description = "NGINX and Nginx Proxy Manager" },
                 new() { Id = new Guid("716cfff3-594a-4074-875b-d5b958807910"), Name = "WireGuard", Description = "WireGuard VPN tunnels" },
                 new() { Id = new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f"), Name = "Proxmox", Description = "Proxmox Virtual Environment" },
+                new() { Id = new Guid("9b4f494d-7621-483b-87a9-fbb68d480ff9"), Name = "ZFS", Description = "ZFS filesystems, storage pools and snapshots" },
                 new() { Id = new Guid("1e82ea7d-e3a9-4911-b8c0-2a632bbba34a"), Name = "LXC", Description = "Linux Containers" },
                 new() { Id = new Guid("5feaaaff-76c9-4376-8ba7-af5314f4721d"), Name = "Terraform", Description = "Infrastructure as code with Terraform" },
                 new() { Id = new Guid("f02e7311-6c1c-497b-a9f9-7a55132c517b"), Name = "Azure DevOps", Description = "Azure DevOps pipelines and deployments" },

@@ -169,6 +169,22 @@
 
                 new()
                 {
+                    Id = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                    Title = "Management Device",
+                    ShortDescription = "A Beelink BT3 Pro for HomeLab maintenance",
+                    Description = "A Beelink BT3 Pro running Debian provides a local console and SSH access for maintaining the HomeLab, with zsh, kmscon, Git and Codex.",
+                    Content = "HomeLabManagementDevice",
+                    Published = true,
+                    PostedOn = new DateTime(2026, 1, 3),
+                    Modified = new DateTime(2026, 11, 15),
+                    AuthorId = Authors.MarkPollardId,
+                    CategoryId = Categories.HomeLabSetupId,
+                    Rank = 40,
+                    UrlSlug = "homelab-management-device"
+                },
+
+                new()
+                {
                     Id = new Guid("e0e88c62-c3bf-4ad4-8875-f57f89bc918c"),
                     Title = "Mac theme on Ubuntu",
                     ShortDescription = "Switching WhiteSur between light and dark",

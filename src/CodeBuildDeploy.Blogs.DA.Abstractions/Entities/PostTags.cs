@@ -40,6 +40,7 @@
                 new() { PostId = new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa") },
                 new() { PostId = new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), TagId = new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7") },
                 new() { PostId = new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), TagId = new Guid("1e82ea7d-e3a9-4911-b8c0-2a632bbba34a") },
+                new() { PostId = new Guid("5229849a-3b83-4b6e-b75d-f0a2153e2a08"), TagId = new Guid("9b4f494d-7621-483b-87a9-fbb68d480ff9") },
 
                 new() { PostId = new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), TagId = new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2") },
                 new() { PostId = new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"), TagId = new Guid("5feaaaff-76c9-4376-8ba7-af5314f4721d") },

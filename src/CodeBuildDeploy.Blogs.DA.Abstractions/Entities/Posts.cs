@@ -171,8 +171,8 @@
                 {
                     Id = new Guid("79a91732-fb8b-4e43-aded-1112b6ed61a9"),
                     Title = "Azure Infrastructure",
-                    ShortDescription = "Terraform, Azure DevOps and AKS",
-                    Description = "How I provision CodeBuildDeploy on Azure with Terraform and deploy the application to Kubernetes with Helm.",
+                    ShortDescription = "Private Azure resources for the HomeLab",
+                    Description = "Azure subscriptions extend the HomeLab over WireGuard, with public HTTPS handled by the NanoPi. CodeBuildDeploy uses Terraform to configure its Azure environment on that shared infrastructure.",
                     Content = "HomeLabAzureInfrastructure",
                     Published = true,
                     PostedOn = new DateTime(2026, 11, 22),

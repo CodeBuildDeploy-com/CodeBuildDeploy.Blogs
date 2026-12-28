@@ -92,6 +92,11 @@
                 new() { PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"), TagId = new Guid("aaf6114c-a21b-4f55-980f-0754e9db8c96") },
                 new() { PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"), TagId = new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f") },
                 new() { PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"), TagId = new Guid("a4c739d4-219a-447e-9c38-7e4be5d57f1b") },
+
+                new() { PostId = new Guid("8adbdd78-c595-4cab-b316-a981fbc87110"), TagId = new Guid("fecef25a-9a1e-4ea8-b987-fec7597b6a00") },
+                new() { PostId = new Guid("8adbdd78-c595-4cab-b316-a981fbc87110"), TagId = new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f") },
+                new() { PostId = new Guid("8adbdd78-c595-4cab-b316-a981fbc87110"), TagId = new Guid("f5bc44bf-f42e-447d-8bed-ee6aa59061e3") },
+                new() { PostId = new Guid("8adbdd78-c595-4cab-b316-a981fbc87110"), TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa") },
             ];
         }
     }

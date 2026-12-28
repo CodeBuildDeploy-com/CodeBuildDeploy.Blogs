@@ -44,7 +44,8 @@
                 new() { Id = new Guid("fcf1a051-9d46-4f51-bc17-4f19aa7ee28f"), Name = "Coral", Description = "Google Coral Edge TPU accelerators" },
                 new() { Id = new Guid("ce420bd2-3495-4c1a-bea9-0e0bce3945ae"), Name = "Home Assistant", Description = "Home Assistant smart home automation and dashboards" },
                 new() { Id = new Guid("c378fb64-d34a-4e87-890b-70c784a1a546"), Name = "Zigbee", Description = "Zigbee devices, coordinators and Zigbee2MQTT" },
-                new() { Id = new Guid("aaf6114c-a21b-4f55-980f-0754e9db8c96"), Name = "Philips Hue", Description = "Philips Hue smart lighting and bridge integration" }
+                new() { Id = new Guid("aaf6114c-a21b-4f55-980f-0754e9db8c96"), Name = "Philips Hue", Description = "Philips Hue smart lighting and bridge integration" },
+                new() { Id = new Guid("fecef25a-9a1e-4ea8-b987-fec7597b6a00"), Name = "Immich", Description = "Immich photo and video management" }
             ];
         }
     }

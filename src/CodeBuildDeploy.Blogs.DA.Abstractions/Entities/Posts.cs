@@ -233,6 +233,22 @@
 
                 new()
                 {
+                    Id = new Guid("8adbdd78-c595-4cab-b316-a981fbc87110"),
+                    Title = "Immich",
+                    ShortDescription = "NAS photo library and Python album imports",
+                    Description = "How the HomeLab runs Immich in a Proxmox container, indexes a NAS-backed photo library and uses Python to rebuild albums from the existing folder structure.",
+                    Content = "HomeLabImmich",
+                    Published = true,
+                    PostedOn = new DateTime(2026, 1, 3),
+                    Modified = new DateTime(2026, 1, 3),
+                    AuthorId = Authors.MarkPollardId,
+                    CategoryId = Categories.HomeLabSetupId,
+                    Rank = 70,
+                    UrlSlug = "homelab-immich"
+                },
+
+                new()
+                {
                     Id = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
                     Title = "SSH server on Windows",
                     ShortDescription = "Windows OpenSSH and PowerShell over SSH",

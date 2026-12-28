@@ -60,7 +60,7 @@ docker compose up -d --build
 The services use entity framework migrations code first to manage their associated schemas. 
 The services have a dedicated project for the migrations code which builds a container that can be run against the appropriate database.
 
-The `InitialCreate` migration creates the current Blogs schema and seed data in a single step. It retains migration ID `20240523111930_InitialCreate` so existing databases that have applied the previous migration chain through `20261226160931_AddDoraPost` recognise the baseline as applied. Keep their existing migration history rows. Use the SQL script for new databases. To upgrade a database behind that state, first run the previous migration chain from Blogs `1.1.110` or commit `5f34ba5`.
+The `InitialCreate` migration creates the current Blogs schema and seed data in one step, including the Frigate and Home Assistant posts. It retains migration ID `20240523111930_InitialCreate` so existing databases that applied through `20261228153346_AddHomeLabHomeAssistantPost` recognise the baseline as applied. Keep their existing migration history rows. Use `10-InitialCreate.sql` for new databases. For databases behind this baseline, first apply the previous migration chain from commit `16a91ce`.
 
 ## Creating Migrations
 

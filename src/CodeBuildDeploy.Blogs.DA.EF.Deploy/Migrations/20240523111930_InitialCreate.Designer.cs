@@ -224,7 +224,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
                             Content = "WSLInterop",
                             Description = "Read how to seamlessly call Linux commands, such as grep, directly from Powershell on you Windows machine.",
-                            Modified = new DateTime(2024, 6, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Modified = new DateTime(2021, 9, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2019, 10, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
                             Rank = 40,
@@ -239,7 +239,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
                             Content = "WslAnsible",
                             Description = "Read how to setup Ansible on Windows Subsystem for Linux, including setting up for seamlessly calling from windows powershell.",
-                            Modified = new DateTime(2024, 6, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Modified = new DateTime(2021, 9, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2019, 10, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
                             Rank = 30,
@@ -358,12 +358,12 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
                             CategoryId = new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"),
                             Content = "HomeLabAzureInfrastructure",
-                            Description = "How I provision CodeBuildDeploy on Azure with Terraform and deploy the application to Kubernetes with Helm.",
+                            Description = "Azure subscriptions extend the HomeLab over WireGuard, with public HTTPS handled by the NanoPi. CodeBuildDeploy uses Terraform to configure its Azure environment on that shared infrastructure.",
                             Modified = new DateTime(2026, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2026, 11, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
                             Rank = 30,
-                            ShortDescription = "Terraform, Azure DevOps and AKS",
+                            ShortDescription = "Private Azure resources for the HomeLab",
                             Title = "Azure Infrastructure",
                             UrlSlug = "homelab-azure-infrastructure"
                         },
@@ -381,6 +381,36 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             ShortDescription = "A Beelink BT3 Pro for HomeLab maintenance",
                             Title = "Management Device",
                             UrlSlug = "homelab-management-device"
+                        },
+                        new
+                        {
+                            Id = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
+                            CategoryId = new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"),
+                            Content = "HomeLabFrigate",
+                            Description = "How the HomeLab runs ten cameras with Frigate on a Debian 13 VM, using Docker, Radeon video decoding, USB Coral detection and a tuned Frigate+ model.",
+                            Modified = new DateTime(2026, 11, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2026, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Published = true,
+                            Rank = 50,
+                            ShortDescription = "Frigate on Debian with Coral and Radeon",
+                            Title = "Home surveillance with Frigate",
+                            UrlSlug = "homelab-frigate"
+                        },
+                        new
+                        {
+                            Id = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"),
+                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
+                            CategoryId = new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"),
+                            Content = "HomeLabHomeAssistant",
+                            Description = "How the HomeLab uses a custom Home Assistant dashboard to bring together Hue lighting, radiator controls, Aqara blinds, Zigbee sensors, Nest Protect alarms and Frigate cameras.",
+                            Modified = new DateTime(2026, 11, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2022, 12, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Published = true,
+                            Rank = 60,
+                            ShortDescription = "Custom dashboard and smart home devices",
+                            Title = "Home Assistant",
+                            UrlSlug = "homelab-home-assistant"
                         },
                         new
                         {
@@ -720,6 +750,101 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         {
                             PostId = new Guid("ba35a94b-5d7b-4763-86b1-b6bb8c8104e7"),
                             TagId = new Guid("af9d459c-cd32-434f-b500-fc2c0f917ef7")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("4d956b78-210d-400a-bd9a-d1278da64252")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("88131551-e717-47f9-b33d-b985427ae9ee")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("e13f38d0-5517-41f5-bdab-89b743709e90")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("3e206ed5-3029-4883-bd83-34ee90c96745")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("6961e675-7008-46a5-a75d-1c473ada45ea")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("f185d5ed-dd0f-44ad-a693-d8b95d23ec54")
+                        },
+                        new
+                        {
+                            PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                            TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa")
+                        },
+                        new
+                        {
+                            PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                            TagId = new Guid("4d956b78-210d-400a-bd9a-d1278da64252")
+                        },
+                        new
+                        {
+                            PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                            TagId = new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7")
+                        },
+                        new
+                        {
+                            PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                            TagId = new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f")
+                        },
+                        new
+                        {
+                            PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                            TagId = new Guid("a4c739d4-219a-447e-9c38-7e4be5d57f1b")
+                        },
+                        new
+                        {
+                            PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                            TagId = new Guid("fcf1a051-9d46-4f51-bc17-4f19aa7ee28f")
+                        },
+                        new
+                        {
+                            PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"),
+                            TagId = new Guid("ce420bd2-3495-4c1a-bea9-0e0bce3945ae")
+                        },
+                        new
+                        {
+                            PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"),
+                            TagId = new Guid("c378fb64-d34a-4e87-890b-70c784a1a546")
+                        },
+                        new
+                        {
+                            PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"),
+                            TagId = new Guid("aaf6114c-a21b-4f55-980f-0754e9db8c96")
+                        },
+                        new
+                        {
+                            PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"),
+                            TagId = new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f")
+                        },
+                        new
+                        {
+                            PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"),
+                            TagId = new Guid("a4c739d4-219a-447e-9c38-7e4be5d57f1b")
                         });
                 });
 
@@ -935,6 +1060,48 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Id = new Guid("af9d459c-cd32-434f-b500-fc2c0f917ef7"),
                             Description = "DevOps Research and Assessment and software delivery metrics",
                             Name = "DORA"
+                        },
+                        new
+                        {
+                            Id = new Guid("4d956b78-210d-400a-bd9a-d1278da64252"),
+                            Description = "Debian Linux distribution",
+                            Name = "Debian"
+                        },
+                        new
+                        {
+                            Id = new Guid("e13f38d0-5517-41f5-bdab-89b743709e90"),
+                            Description = "Z shell and shell configuration",
+                            Name = "zsh"
+                        },
+                        new
+                        {
+                            Id = new Guid("a4c739d4-219a-447e-9c38-7e4be5d57f1b"),
+                            Description = "Frigate network video recorder and local object detection",
+                            Name = "Frigate"
+                        },
+                        new
+                        {
+                            Id = new Guid("fcf1a051-9d46-4f51-bc17-4f19aa7ee28f"),
+                            Description = "Google Coral Edge TPU accelerators",
+                            Name = "Coral"
+                        },
+                        new
+                        {
+                            Id = new Guid("ce420bd2-3495-4c1a-bea9-0e0bce3945ae"),
+                            Description = "Home Assistant smart home automation and dashboards",
+                            Name = "Home Assistant"
+                        },
+                        new
+                        {
+                            Id = new Guid("c378fb64-d34a-4e87-890b-70c784a1a546"),
+                            Description = "Zigbee devices, coordinators and Zigbee2MQTT",
+                            Name = "Zigbee"
+                        },
+                        new
+                        {
+                            Id = new Guid("aaf6114c-a21b-4f55-980f-0754e9db8c96"),
+                            Description = "Philips Hue smart lighting and bridge integration",
+                            Name = "Philips Hue"
                         });
                 });
 

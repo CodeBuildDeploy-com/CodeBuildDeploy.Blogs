@@ -201,6 +201,38 @@
 
                 new()
                 {
+                    Id = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                    Title = "Home surveillance with Frigate",
+                    ShortDescription = "Frigate on Debian with Coral and Radeon",
+                    Description = "How the HomeLab runs ten cameras with Frigate on a Debian 13 VM, using Docker, Radeon video decoding, USB Coral detection and a tuned Frigate+ model.",
+                    Content = "HomeLabFrigate",
+                    Published = true,
+                    PostedOn = new DateTime(2026, 1, 3),
+                    Modified = new DateTime(2026, 11, 22),
+                    AuthorId = Authors.MarkPollardId,
+                    CategoryId = Categories.HomeLabSetupId,
+                    Rank = 50,
+                    UrlSlug = "homelab-frigate"
+                },
+
+                new()
+                {
+                    Id = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"),
+                    Title = "Home Assistant",
+                    ShortDescription = "Custom dashboard and smart home devices",
+                    Description = "How the HomeLab uses a custom Home Assistant dashboard to bring together Hue lighting, radiator controls, Aqara blinds, Zigbee sensors, Nest Protect alarms and Frigate cameras.",
+                    Content = "HomeLabHomeAssistant",
+                    Published = true,
+                    PostedOn = new DateTime(2022, 12, 19),
+                    Modified = new DateTime(2026, 11, 22),
+                    AuthorId = Authors.MarkPollardId,
+                    CategoryId = Categories.HomeLabSetupId,
+                    Rank = 60,
+                    UrlSlug = "homelab-home-assistant"
+                },
+
+                new()
+                {
                     Id = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
                     Title = "SSH server on Windows",
                     ShortDescription = "Windows OpenSSH and PowerShell over SSH",

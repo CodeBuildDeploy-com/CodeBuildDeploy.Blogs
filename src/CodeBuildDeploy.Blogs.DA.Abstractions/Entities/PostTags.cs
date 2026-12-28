@@ -79,6 +79,19 @@
                 new() { PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"), TagId = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33") },
                 new() { PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"), TagId = new Guid("6961e675-7008-46a5-a75d-1c473ada45ea") },
                 new() { PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"), TagId = new Guid("f185d5ed-dd0f-44ad-a693-d8b95d23ec54") },
+
+                new() { PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"), TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa") },
+                new() { PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"), TagId = new Guid("4d956b78-210d-400a-bd9a-d1278da64252") },
+                new() { PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"), TagId = new Guid("8df60d46-9a9d-46e1-b90d-d9bac8110ef7") },
+                new() { PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"), TagId = new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f") },
+                new() { PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"), TagId = new Guid("a4c739d4-219a-447e-9c38-7e4be5d57f1b") },
+                new() { PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"), TagId = new Guid("fcf1a051-9d46-4f51-bc17-4f19aa7ee28f") },
+
+                new() { PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"), TagId = new Guid("ce420bd2-3495-4c1a-bea9-0e0bce3945ae") },
+                new() { PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"), TagId = new Guid("c378fb64-d34a-4e87-890b-70c784a1a546") },
+                new() { PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"), TagId = new Guid("aaf6114c-a21b-4f55-980f-0754e9db8c96") },
+                new() { PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"), TagId = new Guid("04e9a93b-dd12-4217-99cb-ece19c0b567f") },
+                new() { PostId = new Guid("fe4df39c-4233-482d-850d-e98aabe6c14e"), TagId = new Guid("a4c739d4-219a-447e-9c38-7e4be5d57f1b") },
             ];
         }
     }

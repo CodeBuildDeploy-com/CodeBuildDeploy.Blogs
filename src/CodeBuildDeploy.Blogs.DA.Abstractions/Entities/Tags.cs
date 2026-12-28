@@ -39,7 +39,12 @@
                 new() { Id = new Guid("ffce6d7e-cf8e-47ca-ae51-64e84db7be33"), Name = "kmscon", Description = "Linux userspace virtual console" },
                 new() { Id = new Guid("af9d459c-cd32-434f-b500-fc2c0f917ef7"), Name = "DORA", Description = "DevOps Research and Assessment and software delivery metrics" },
                 new() { Id = new Guid("4d956b78-210d-400a-bd9a-d1278da64252"), Name = "Debian", Description = "Debian Linux distribution" },
-                new() { Id = new Guid("e13f38d0-5517-41f5-bdab-89b743709e90"), Name = "zsh", Description = "Z shell and shell configuration" }
+                new() { Id = new Guid("e13f38d0-5517-41f5-bdab-89b743709e90"), Name = "zsh", Description = "Z shell and shell configuration" },
+                new() { Id = new Guid("a4c739d4-219a-447e-9c38-7e4be5d57f1b"), Name = "Frigate", Description = "Frigate network video recorder and local object detection" },
+                new() { Id = new Guid("fcf1a051-9d46-4f51-bc17-4f19aa7ee28f"), Name = "Coral", Description = "Google Coral Edge TPU accelerators" },
+                new() { Id = new Guid("ce420bd2-3495-4c1a-bea9-0e0bce3945ae"), Name = "Home Assistant", Description = "Home Assistant smart home automation and dashboards" },
+                new() { Id = new Guid("c378fb64-d34a-4e87-890b-70c784a1a546"), Name = "Zigbee", Description = "Zigbee devices, coordinators and Zigbee2MQTT" },
+                new() { Id = new Guid("aaf6114c-a21b-4f55-980f-0754e9db8c96"), Name = "Philips Hue", Description = "Philips Hue smart lighting and bridge integration" }
             ];
         }
     }

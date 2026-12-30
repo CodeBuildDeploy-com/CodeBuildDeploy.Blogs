@@ -932,6 +932,36 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         {
                             PostId = new Guid("06bb067c-62a0-4f66-8ac7-50dc3e880279"),
                             TagId = new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2")
+                        },
+                        new
+                        {
+                            PostId = new Guid("06bb067c-62a0-4f66-8ac7-50dc3e880279"),
+                            TagId = new Guid("2017a12c-71c7-4230-9939-10b865e9b916")
+                        },
+                        new
+                        {
+                            PostId = new Guid("b71ce019-8929-456a-a4da-101585f13d92"),
+                            TagId = new Guid("2017a12c-71c7-4230-9939-10b865e9b916")
+                        },
+                        new
+                        {
+                            PostId = new Guid("26d005b9-5505-4646-9194-cd8358817ac8"),
+                            TagId = new Guid("2017a12c-71c7-4230-9939-10b865e9b916")
+                        },
+                        new
+                        {
+                            PostId = new Guid("07a35405-be1e-40b9-b243-ef4f9d2da431"),
+                            TagId = new Guid("2017a12c-71c7-4230-9939-10b865e9b916")
+                        },
+                        new
+                        {
+                            PostId = new Guid("84c2efc6-ba79-427b-bcf2-aa95f9c04909"),
+                            TagId = new Guid("2017a12c-71c7-4230-9939-10b865e9b916")
+                        },
+                        new
+                        {
+                            PostId = new Guid("d59f4784-4144-4ead-a1b7-ee829a52903b"),
+                            TagId = new Guid("2017a12c-71c7-4230-9939-10b865e9b916")
                         });
                 });
 
@@ -1195,6 +1225,12 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Id = new Guid("fecef25a-9a1e-4ea8-b987-fec7597b6a00"),
                             Description = "Immich photo and video management",
                             Name = "Immich"
+                        },
+                        new
+                        {
+                            Id = new Guid("2017a12c-71c7-4230-9939-10b865e9b916"),
+                            Description = "Artificial intelligence, coding agents, and machine learning in practice",
+                            Name = "AI"
                         });
                 });
 

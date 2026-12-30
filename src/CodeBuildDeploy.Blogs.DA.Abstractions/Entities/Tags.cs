@@ -46,7 +46,17 @@
                 new() { Id = new Guid("c378fb64-d34a-4e87-890b-70c784a1a546"), Name = "Zigbee", Description = "Zigbee devices, coordinators and Zigbee2MQTT" },
                 new() { Id = new Guid("aaf6114c-a21b-4f55-980f-0754e9db8c96"), Name = "Philips Hue", Description = "Philips Hue smart lighting and bridge integration" },
                 new() { Id = new Guid("fecef25a-9a1e-4ea8-b987-fec7597b6a00"), Name = "Immich", Description = "Immich photo and video management" },
-                new() { Id = new Guid("2017a12c-71c7-4230-9939-10b865e9b916"), Name = "AI", Description = "Artificial intelligence, coding agents, and machine learning in practice" }
+                new() { Id = new Guid("2017a12c-71c7-4230-9939-10b865e9b916"), Name = "AI", Description = "Artificial intelligence, coding agents, and machine learning in practice" },
+                new() { Id = new Guid("538063db-7710-4d42-b977-bd261b228fe1"), Name = "Claude", Description = "Anthropic Claude models, Claude Code, and hosted Claude inference" },
+                new() { Id = new Guid("74a794aa-a6af-4a16-98c9-6beb31a3da14"), Name = "OpenCode", Description = "The OpenCode terminal coding agent and its model providers" },
+                new() { Id = new Guid("7103c347-df75-4c81-9237-d99eacb932a4"), Name = "DeepSeek", Description = "DeepSeek models for coding and reasoning" },
+                new() { Id = new Guid("a8dddd37-54ca-45ff-b133-95eb8519dd41"), Name = "Terminal", Description = "Terminal applications, shells, and command-line workflows" },
+                new() { Id = new Guid("fc29dfc0-ee51-41d3-bdea-3a5bca88149a"), Name = "Microsoft Foundry", Description = "Deploying and using AI models in Microsoft Foundry on Azure" },
+                new() { Id = new Guid("08b8adf7-7861-4bd9-bad2-4bc17b7244f2"), Name = "Fireworks AI", Description = "Hosted model inference through Fireworks AI" },
+                new() { Id = new Guid("fd6823d1-cc1d-49c0-b960-2df7c09acd5b"), Name = "Gemini", Description = "Google Gemini models, hosted inference, and Google AI plans" },
+                new() { Id = new Guid("8893bb21-5df6-4d65-98a7-1ab052ee7708"), Name = "Antigravity", Description = "Google Antigravity and its terminal coding agent" },
+                new() { Id = new Guid("5fe13ace-f069-41d9-90b0-3636d41b1d02"), Name = "Amazon Bedrock", Description = "Managed model inference through Amazon Bedrock on AWS" },
+                new() { Id = new Guid("e16eeca7-0dd6-4459-a2fc-e535202baa33"), Name = "Local Inference", Description = "Running AI models locally, including hardware and runtime choices" }
             ];
         }
     }

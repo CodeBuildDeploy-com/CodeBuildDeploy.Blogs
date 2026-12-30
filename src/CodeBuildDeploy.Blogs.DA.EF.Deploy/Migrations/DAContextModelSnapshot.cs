@@ -464,10 +464,25 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Modified = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             PostedOn = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
-                            Rank = 70,
+                            Rank = 5,
                             ShortDescription = "Serverless DeepSeek on Foundry and Fireworks",
                             Title = "OpenCode with serverless DeepSeek models",
                             UrlSlug = "opencode-serverless-deepseek"
+                        },
+                        new
+                        {
+                            Id = new Guid("06bb067c-62a0-4f66-8ac7-50dc3e880279"),
+                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
+                            CategoryId = new Guid("09a8afe4-d726-43f6-9878-41ca1a4d5b39"),
+                            Content = "CodingAgents",
+                            Description = "How agentic coding works in OpenCode, Claude Code and Codex, how to compare coding models, and when to use cloud inference, a subscription or local hardware.",
+                            Modified = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Published = true,
+                            Rank = 5,
+                            ShortDescription = "Terminal agents, coding models and hosting",
+                            Title = "Coding Agents",
+                            UrlSlug = "coding-agents"
                         });
                 });
 
@@ -901,6 +916,21 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         new
                         {
                             PostId = new Guid("b71ce019-8929-456a-a4da-101585f13d92"),
+                            TagId = new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2")
+                        },
+                        new
+                        {
+                            PostId = new Guid("06bb067c-62a0-4f66-8ac7-50dc3e880279"),
+                            TagId = new Guid("6961e675-7008-46a5-a75d-1c473ada45ea")
+                        },
+                        new
+                        {
+                            PostId = new Guid("06bb067c-62a0-4f66-8ac7-50dc3e880279"),
+                            TagId = new Guid("f185d5ed-dd0f-44ad-a693-d8b95d23ec54")
+                        },
+                        new
+                        {
+                            PostId = new Guid("06bb067c-62a0-4f66-8ac7-50dc3e880279"),
                             TagId = new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2")
                         });
                 });

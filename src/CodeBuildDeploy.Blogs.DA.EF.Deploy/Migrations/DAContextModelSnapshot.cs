@@ -453,6 +453,21 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             ShortDescription = "Switching WhiteSur between light and dark",
                             Title = "Mac theme on Ubuntu",
                             UrlSlug = "mac-theme-on-ubuntu"
+                        },
+                        new
+                        {
+                            Id = new Guid("b71ce019-8929-456a-a4da-101585f13d92"),
+                            AuthorId = new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"),
+                            CategoryId = new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"),
+                            Content = "OpenCodeServerlessDeepSeek",
+                            Description = "Install OpenCode on Windows, configure Microsoft Foundry and Fireworks AI, and switch between serverless DeepSeek models in the terminal.",
+                            Modified = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PostedOn = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Published = true,
+                            Rank = 70,
+                            ShortDescription = "OpenCode on Windows with Microsoft Foundry and Fireworks AI",
+                            Title = "OpenCode with serverless DeepSeek models",
+                            UrlSlug = "opencode-serverless-deepseek"
                         });
                 });
 
@@ -877,6 +892,16 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         {
                             PostId = new Guid("8adbdd78-c595-4cab-b316-a981fbc87110"),
                             TagId = new Guid("03bbd02b-0b2c-4eff-9874-8561b8bbcafa")
+                        },
+                        new
+                        {
+                            PostId = new Guid("b71ce019-8929-456a-a4da-101585f13d92"),
+                            TagId = new Guid("45485ccf-cc1c-40c2-ac9b-c74a17cc2711")
+                        },
+                        new
+                        {
+                            PostId = new Guid("b71ce019-8929-456a-a4da-101585f13d92"),
+                            TagId = new Guid("f4547542-2b7f-4f9e-8a30-01850657a6b2")
                         });
                 });
 

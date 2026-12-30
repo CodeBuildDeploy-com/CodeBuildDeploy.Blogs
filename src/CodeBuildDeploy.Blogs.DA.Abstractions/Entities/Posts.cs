@@ -298,7 +298,7 @@
                 new()
                 {
                     Id = new Guid("06bb067c-62a0-4f66-8ac7-50dc3e880279"),
-                    Title = "Coding Agents",
+                    Title = "Coding agents and models",
                     ShortDescription = "Terminal agents, coding models and hosting",
                     Description = "How agentic coding works in OpenCode, Claude Code and Codex, how to compare coding models, and when to use cloud inference, a subscription or local hardware.",
                     Content = "CodingAgents",

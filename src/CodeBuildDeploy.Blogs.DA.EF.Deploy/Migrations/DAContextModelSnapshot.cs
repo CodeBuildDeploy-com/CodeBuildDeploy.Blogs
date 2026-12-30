@@ -481,7 +481,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             Published = true,
                             Rank = 5,
                             ShortDescription = "Terminal agents, coding models and hosting",
-                            Title = "Coding Agents",
+                            Title = "Coding agents and models",
                             UrlSlug = "coding-agents"
                         });
                 });

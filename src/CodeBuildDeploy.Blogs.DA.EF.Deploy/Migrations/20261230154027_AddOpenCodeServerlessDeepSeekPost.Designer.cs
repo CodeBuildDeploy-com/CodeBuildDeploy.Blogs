@@ -468,7 +468,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                             PostedOn = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Published = true,
                             Rank = 70,
-                            ShortDescription = "OpenCode on Windows with Microsoft Foundry and Fireworks AI",
+                            ShortDescription = "Serverless DeepSeek on Foundry and Fireworks",
                             Title = "OpenCode with serverless DeepSeek models",
                             UrlSlug = "opencode-serverless-deepseek"
                         });

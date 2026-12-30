@@ -283,7 +283,7 @@
                 {
                     Id = new Guid("b71ce019-8929-456a-a4da-101585f13d92"),
                     Title = "OpenCode with serverless DeepSeek models",
-                    ShortDescription = "OpenCode on Windows with Microsoft Foundry and Fireworks AI",
+                    ShortDescription = "Serverless DeepSeek on Foundry and Fireworks",
                     Description = "Install OpenCode on Windows, configure Microsoft Foundry and Fireworks AI, and switch between serverless DeepSeek models in the terminal.",
                     Content = "OpenCodeServerlessDeepSeek",
                     Published = true,

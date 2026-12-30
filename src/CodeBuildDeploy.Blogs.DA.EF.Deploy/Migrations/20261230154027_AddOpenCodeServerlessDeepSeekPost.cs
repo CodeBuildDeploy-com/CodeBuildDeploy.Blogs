@@ -17,7 +17,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                 schema: "blg",
                 table: "Post",
                 columns: new[] { "Id", "Author_Id", "Category_Id", "Content", "Description", "Modified", "PostedOn", "Published", "Rank", "ShortDescription", "Title", "UrlSlug" },
-                values: new object[] { new Guid("b71ce019-8929-456a-a4da-101585f13d92"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "OpenCodeServerlessDeepSeek", "Install OpenCode on Windows, configure Microsoft Foundry and Fireworks AI, and switch between serverless DeepSeek models in the terminal.", new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 70, "OpenCode on Windows with Microsoft Foundry and Fireworks AI", "OpenCode with serverless DeepSeek models", "opencode-serverless-deepseek" });
+                values: new object[] { new Guid("b71ce019-8929-456a-a4da-101585f13d92"), new Guid("50f29cf4-ab70-4e9f-b225-4fc31ce5b4f6"), new Guid("fc3cb34b-53c9-4342-a139-9ecf6b134008"), "OpenCodeServerlessDeepSeek", "Install OpenCode on Windows, configure Microsoft Foundry and Fireworks AI, and switch between serverless DeepSeek models in the terminal.", new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified), true, 70, "Serverless DeepSeek on Foundry and Fireworks", "OpenCode with serverless DeepSeek models", "opencode-serverless-deepseek" });
 
             migrationBuilder.InsertData(
                 schema: "blg",

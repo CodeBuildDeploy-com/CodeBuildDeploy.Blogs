@@ -112,7 +112,7 @@ namespace CodeBuildDeploy.Blogs.DA.EF.Deploy.Migrations
                         new
                         {
                             Id = new Guid("42eac5c9-5d16-49d4-869d-bf050cdaa0e0"),
-                            Description = "Working from home is a big part of software delivery today. A HomeLab gives me a place to try out the tools and practices I use to build, deploy and run software.\n\nHere’s how I set up my network, run development environments on Proxmox and connect the lab to Azure for CodeBuildDeploy.",
+                            Description = "Working from home is a big part of software delivery today. A HomeLab gives me a place to try out the tools and practices I use to build, deploy and run software.\n\nHere’s how I set up my network, run my software on Proxmox and connect the lab to Azure for CodeBuildDeploy.",
                             Name = "HomeLab Setup",
                             Rank = 20
                         },
